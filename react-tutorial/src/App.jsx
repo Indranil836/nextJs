@@ -9,10 +9,11 @@ function App() {
 
   return (
     <>
-      <Header />
+      <Header title="this is dynamic"/>
       <div>Count: {count}</div>
       <button onClick={() => setCount(count + 1)}>+</button>
       <button onClick={() => setCount(count - 1)}>-</button>
+      <Header title="this is footer"/>
 
     </>
   )
