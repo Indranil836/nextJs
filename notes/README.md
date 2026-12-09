@@ -1,0 +1,10 @@
+# Next.js Study Notes
+
+Beginner-friendly English study notes with visual diagrams, code examples, and interview prep generated from course video transcripts.
+
+## Lessons Index
+
+| # | Lesson | Router / Scope | Summary |
+| :--- | :--- | :--- | :--- |
+| 01 | [Introduction to Next.js: React vs. Next.js, SPA vs. Framework & Course Roadmap](./01-intro-react-vs-nextjs.md) | Overview (App & Pages) | What React & Next.js are, why Next.js adds routing/SEO/SSR/backend, SPA vs. framework, real-world use cases, and the course roadmap. |
+| 02 | [How UI Renders in the Browser, JSX & Virtual DOM](./02-browser-rendering-and-jsx.md) | React Foundations | Browser DOM tree rendering, Vite React setup, JSX syntax & rules (`className`, `{}`), Real vs. Virtual DOM, and interview Q&A. |
