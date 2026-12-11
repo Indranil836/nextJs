@@ -25,19 +25,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <title>this is the title</title>
     </head>
       <header>
-        This is header
         
       </header>
       <body className="min-h-full flex flex-col">
-        <navbar style={{display: "flex", gap: "20px"}}>
-          <Link href="/">home</Link>
-          <Link href="/about">about</Link>
-          <Link href="/dashboard">dashboard</Link>
-        </navbar>
-
+        <div style={{backgroundColor: "teal", color: "white", justifyContent: "center", alignItems: "center", height: "10vh", width: "100vw", padding: "10px"}}>
+          This is header
+          <header style={{display: "flex", gap: "20px"}}>
+            <Link href="/">home</Link>
+            <Link href="/about">about</Link>
+            <Link href="/dashboard">dashboard</Link>
+            <Link href="/blog">blog</Link>
+          </header>
+        </div>
         {children}
         </body>
-      <footer>This is footer</footer>
+      <footer style={{backgroundColor: "teal", color: "white", justifyContent: "center", alignItems: "center", height: "10vh", width: "100vw", padding: "10px"}}>This is footer</footer>
     </html>
   );
 }
